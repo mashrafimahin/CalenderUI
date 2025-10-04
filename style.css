@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #1e1e1e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+}
+
+/* Calendar Container */
+.container {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Header */
+.info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.info h2 {
+  font-size: 1.8rem;
+  color: #222;
+  font-weight: 600;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buttons button {
+  font-size: 1rem;
+  color: #222;
+  background-color: #f2f2f2;
+  border: none;
+  padding: 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.buttons button:hover {
+  background-color: #ddd;
+}
+
+/* Weekday Labels */
+.week ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/*Days*/
+.days ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.days ul li {
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 12px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  color: #222;
+}
+
+/* Hover Effect */
+.days ul li:hover {
+  background-color: #f0f0f0;
+  border-radius: 100px;
+  transform: scale(1.05);
+}
+
+/* Inactive Days */
+.days ul .inactive {
+  color: #aaa;
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Current Day Highlight */
+.days ul .current {
+  background-color: #ff4757;
+  color: #fff;
+  border-radius: 100px;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(255, 71, 87, 0.4);
+}
+
+.days ul .current:hover {
+  background-color: #e84141;
+}
